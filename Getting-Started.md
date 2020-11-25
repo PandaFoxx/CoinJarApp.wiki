@@ -14,11 +14,11 @@
 6. This will launch the project using IIS Express.
 
 ## Using the API
-1. The project is configured to run with the URL `http://localhost:59975`
+1. The project is configured to run with the URL `http://localhost:44351`
 2. Use a client tool like [Postman](https://www.postman.com/) or anything that can make HTTP requests other than just GET.
-3. Send an `HTTP GET` request to `https://localhost:59975/data/total` to see results of `GetTotalAmount()`.
-4. Send an `HTTP POST` request to `https://localhost:59975/data/add?amount=&volume=` to `AddCoin()`.
-5. Send an `HTTP DELETE` request to `https://localhost:59975/data/reset` to `Reset()`.
+3. Send an `HTTP GET` request to `https://localhost:44351/data/total` to see results of `GetTotalAmount()`.
+4. Send an `HTTP POST` request to `https://localhost:44351/data/add?amount=&volume=` to `AddCoin()`.
+5. Send an `HTTP DELETE` request to `https://localhost:44351/data/reset` to `Reset()`.
 
 ## Alternatively
 - The app has been released to my Azure portal and can also be used from this endpoint: [https://coinjarapp.azurewebsites.net](https://coinjarapp.azurewebsites.net)
