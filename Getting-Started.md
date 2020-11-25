@@ -19,3 +19,6 @@
 3. Send an `HTTP GET` request to `https://localhost:59975/data/total` to see results of `GetTotalAmount()`.
 4. Send an `HTTP POST` request to `https://localhost:59975/data/add?amount=&volume=` to `AddCoin()`.
 5. Send an `HTTP DELETE` request to `https://localhost:59975/data/reset` to `Reset()`.
+
+## Troubleshooting
+1. Data is written to a flat text file called `data.txt` in the root of the project. If the file fails to save, make sure that the correct permissions are set on the project folder. (Properties > Security > Full Control)
