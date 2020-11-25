@@ -22,3 +22,4 @@
 
 ## Troubleshooting
 1. Data is written to a flat text file called `data.txt` in the root of the project. If the file fails to save, make sure that the correct permissions are set on the project folder. (Properties > Security > Full Control)
+2. IISExpress is the base "server" for hosting the API, however the app can be hosted in IIS or on an online server should IISExpress not be available.
